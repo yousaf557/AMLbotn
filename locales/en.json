@@ -1,0 +1,232 @@
+{
+  "title": "AMLBot - Comprehensive AML Compliance Solutions for Crypto",
+  "description": "AMLBot provides advanced AML compliance solutions for crypto businesses. Use our AML bot for thorough AML checks and ensure compliance with the latest regulations.",
+  "header": {
+    "products": "Products",
+    "pricing": "Pricing",
+    "analysis": "Analysis",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "about": "About Us",
+    "login": "Login"
+  },
+  "language": {
+    "language": "Language",
+    "english": "English (EN)",
+    "ukrainian": "Ukrainian (UA)",
+    "russian": "Russian (RU)",
+    "spanish": "Spanish (ES)",
+    "french": "French (FR)"
+  },
+  "hero": {
+    "title": "One-stop compliance solution for crypto business",
+    "subtitle": "The AMLBot platform automates AML / KYC procedures and reduces compliance expenses",
+    "demo_button": "Request a demo",
+    "image_alt": "AMLBot Screenshot"
+  },
+  "trusted": {
+    "title": "✅ We are trusted members of",
+    "inatba": "INATBA",
+    "cda": "CDA",
+    "atii": "ATII",
+    "lsw3": "LSW3",
+    "eba": "EBA",
+    "ftahk": "FTAHK"
+  },
+  "clients": {
+    "title": "Our 300+ clients and partners",
+    "boxexchenger": "BoxExchenger",
+    "kuna": "Kuna.io",
+    "cryptopnl": "CryptoPNL",
+    "gateio": "Gate.io",
+    "safe3": "Safe3",
+    "btse": "BTSE",
+    "banana_gun": "Banana Gun",
+    "railgun": "Railgun"
+  },
+  "metrics": {
+    "risky_funds": "+$100 000 000",
+    "risky_funds_desc": "Amount of the risky funds detected",
+    "binance": "Binance",
+    "okx": "OKX",
+    "huobi": "Huobi",
+    "compliance_desc": "Compliance departments that accept our AML procedures",
+    "providers_checked": "60,000+",
+    "providers_checked_desc": "Service providers checked"
+  },
+  "initiatives": {
+    "title": "Our initiatives",
+    "read_time": "2 min read",
+    "blog1_title": "How to Open a Financial Institution Account at Binance",
+    "blog1_excerpt": "How to Open a Financial Institution Account at Binance If You Are a Crypto...",
+    "blog1_image": "Blog Post 1",
+    "blog2_title": "AMLBot Team Attends EU Crypto Regulation Round Table",
+    "blog2_excerpt": "With the application of the Markets in Crypto Assets (MiCA) on the horizon...",
+    "blog2_image": "Blog Post 2",
+    "blog3_title": "How AML Regulations Are Changing in 2023",
+    "blog3_excerpt": "Organized crime's motivation is the money perpetrators stand to make out...",
+    "blog3_image": "Blog Post 3"
+  },
+  "press": {
+    "coindesk": "CoinDesk",
+    "decrypt": "Decrypt",
+    "cointelegraph": "Cointelegraph"
+  },
+  "services": {
+    "title": "AMLBot's Services",
+    "subtitle": "We provide full pack of options for safe work with crypto",
+    "aml_screening": {
+      "title": "AML/KYT screening",
+      "description": "API solutions that empower AML compliance tools within your current system. All transactions are automatically verified to comply with AML and FATF requirements and reduce your business risk exposure.",
+      "image": "AML Screening"
+    },
+    "kyc": {
+      "title": "KYC for business",
+      "description": "The streamlined and automated verification process empowers your business to swiftly onboard customers, reducing manual effort and mitigating identity fraud and illicit activity risks.",
+      "image": "KYC for Business"
+    },
+    "aml_procedures": {
+      "title": "AML/KYC procedures",
+      "description": "Launch your crypto venture with ease, simplicity, and confidence through our streamlined AML and KYC consulting, ensuring smooth compliance and effective risk management right from the beginning.",
+      "image": "AML/KYC Procedures"
+    },
+    "corporate_accounts": {
+      "title": "Corporate accounts at CEX/EMI",
+      "description": "Streamline corporate account opening on CEX EMI with our expert assistance, ensuring your focus remains on business growth in the crypto industry.",
+      "image": "Corporate Accounts"
+    },
+    "blockchain_investigations": {
+      "title": "Blockchain investigations",
+      "description": "Recover stolen cryptocurrencies with AMLBot's expert blockchain investigations, swiftly identifying culprits and tracing funds for effective recovery.",
+      "image": "Blockchain Investigations"
+    },
+    "learn_more": "Learn more →"
+  },
+  "iso": {
+    "title": "ISO certified",
+    "description": "We continually improve our security measures to uphold trust and safety. Learn more about our certifications",
+    "learn_more": "Learn more →",
+    "image": "ISO Certified Icon"
+  },
+  "interface": {
+    "image": "AMLBot interface"
+  },
+  "why": {
+    "title": "Why AMLBot?",
+    "personalized": {
+      "title": "Personalized Approach",
+      "point1": "AMLBot offers a wide range of compliance solutions customized for each client.",
+      "point2": "We're confident in meeting your demands after helping 300+ crypto enterprises of all sizes in 25 jurisdictions.",
+      "image": "Target Icon"
+    },
+    "discuss_button": "Let's discuss"
+  },
+  "platform": {
+    "title": "Integrated Compliance Platform",
+    "point1": "We offer KYT/Wallet Screening, KYC, AML, and more for crypto businesses.",
+    "point2": "AMLBot' risk scoring is based on multiple data sources, ensuring that we have the most reliable data in the industry.",
+    "point3": "Our user-friendly services and solutions streamline your company processes, removing compliance provider complexity.",
+    "image": "Star Icon"
+  },
+  "support": {
+    "title": "Customer Support",
+    "description": "AMLBot understands the significance of fast, friendly customer support, thus we're always here for our clients. 24/7 support.",
+    "note": "An answer during the night may take a bit longer",
+    "contact": "Contact →",
+    "image": "Paper Plane Icon"
+  },
+  "team": {
+    "title": "Meet the core team",
+    "slava": {
+      "name": "Slava Demchuk",
+      "role": "Co-Founder",
+      "image": "Slava Demchuk"
+    },
+    "sid": {
+      "name": "Sid Panda",
+      "role": "Blockchain Analyst",
+      "image": "Sid Panda"
+    },
+    "anmol": {
+      "name": "Anmol Jain",
+      "role": "VP",
+      "image": "Anmol Jain"
+    }
+  },
+  "social": {
+    "linkedin": "LinkedIn"
+  },
+  "faq": {
+    "title": "FAQs",
+    "question1": "What does the AMLBot check show?",
+    "answer1": "The basic AMLBot check result includes risk score percentage, sources of risk, and belonging to the blacklist.\n\nIn addition, the check result may include various optional information about the address, such as belonging to the cluster, actual balance, and transferred funds amount.\n\nThe check result may be incomplete in relation to the described data if the necessary information is missing.\n\nPlease note that for blockchains that are in the limited mode, clustering and percentage value of the check risk score are not available. A risk score can be provided for a counterparty only if it relates to an entity.",
+    "question2": "What does the percentage risk score mean?",
+    "answer2": "The overall risk score (percentage) is the probability that the address is associated with illegal activity.\n\nAMLBot finds connections of a checked address to other addresses on the blockchain and with entities of different categories, each with a different conditional risk score, and calculates the overall risk score based on those connections.\n\nThe overall risk score calculation takes into account the risk severity of connections found. For example, in the case of connections to entity categories Mining (0% risk) and Darknet (100% risk), the risk impact of Darknet, as a more risky category, will be higher, and Mining will have less weight in the risk assessment.",
+    "question3": "What do the sources of risk mean?",
+    "answer3": "AMLBot checks the specified wallet address for connections to known blockchain services - entities. AMLBot conventionally groups these services into groups with different risk levels of illegal activity - entity categories.\n\nThe AML check shows the connections of the checked address to these entity categories as the sources of risk, with which the address interacted, and the percentage of funds transferred from/to these services.\n\nBased on all the sources of risk, an overall risk score is calculated, which helps the user to make further decisions about the assets.",
+    "question4": "What is the difference between an address and a transaction checks?",
+    "answer4": "An address check is an analysis of all its connections to other addresses and entities on blockchains, considering incoming and outgoing funds movement.\n\nA transaction check process differs from the address check, and the result depends on your side in the transaction. The overall risk score always relates to the counterparty.\n\nTo check a transaction you need to specify the TxID and the destination address of the transaction and select your side in the transaction:\n- Recipient (you got a deposit to your wallet) - the addresses from which the funds were received are checked. The sources of risk describe the services from which the TX senders accumulated the transferred funds with a percentage breakdown.\n- Sender (you made a withdrawal from your wallet) - the wallet that received the funds is checked. The sources of risk describe all connections of the recipient address with a percentage breakdown.\n\nThus, when checking a transaction, the risks for the recipient are checked if you receive funds, and the risks for the sender if you send funds.",
+    "question5": "How do I understand risk assessment?",
+    "answer5": "Each client determines for himself what percentage of risk is acceptable for him. Conventionally, the risk score can be divided as follows:\n- 0-25% is a clean wallet/transaction;\n- 25-75% is the average level of risk;\n- 75%+ such a wallet/transaction is considered risky.\nIt is also worth paying attention to the red sources of risk in the detailed analysis, described in page",
+    "question6": "What cryptocurrencies does AMLBot analyze?",
+    "answer6": "AMLBot supports all major blockchains and tokens on them. We are constantly adding support for additional cryptocurrencies. You can always check the up-to-date list of supported cryptocurrencies in web dashboard or in API Documentation .",
+    "question7": "How does AMLBot help to protect you against blocking?",
+    "answer7": "By checking counterparties' wallets before a transaction, you can reject their assets if the risk score is high. Also, before transferring funds to other services, you can check your wallet address and save the result (make a screenshot).\n\nIf the check shows that your assets had no connection with illegal activity and the service blocked you, you can provide the saved result to confirm the purity of your assets.",
+    "question8": "The risk is higher than 50%, but I am certain that the address is reliable. What to do?",
+    "answer8": "The check results are based on the international databases, which are constantly updated. So an address that had 0% risk yesterday may have received or given the asset to a risky counterparty today. In this case, the risk score will change. If you want to be sure of the result and determine what the cause of the high risk is, we can do a detailed check for you. To do it, email us at info@amlbot.com",
+    "question9": "How often are checks recommended to do?",
+    "answer9": "An answer to this question depends on your unique risk model. The general recommendation would be to perform an AML check every time you interact with an unknown wallet or a smart contract.",
+    "question10": "How quickly is the balance replenished?",
+    "answer10": "After transaction confirmation, the balance is replenished:\n• up to 10 minutes if the payment was made within 24 hours after the invoice was issued,\n• up to 25 minutes if the payment was made after 24 hours after the invoice issuance. Overall, BTC, ETH, USDT, and fiat are processed faster than other cryptocurrencies.",
+    "question11": "How does AMLBot ensure data protection?",
+    "answer11": "AMLBot safeguards data by adhering to rigorous standards, as validated by our ISO 9001 and ISO 27001 certifications.\n\nOur ISO 9001 certification highlights our commitment to delivering consistent quality and enhancing customer satisfaction. More crucially, our ISO 27001 certification demonstrates our dedication to maintaining high standards of information security, ensuring the protection of sensitive data, and achieving regulatory compliance.\n\nLearn more about our certifications here."
+  },
+  "chat": {
+    "title": "Hi! How can I assist you?",
+    "description": "Our support team is here to help"
+  },
+  "modal": {
+    "demo_title": "Demo Request Received",
+    "demo_message": "Thank you for your interest! Our team will contact you shortly to schedule a demo.",
+    "wallet_title": "Wallet Check Simulation",
+    "wallet_message": "This is a simulation of our wallet checking functionality. In a real implementation, this would connect to our AML analysis system.",
+    "wallet_result": "✅ Simulated check complete - No risks detected",
+    "close": "Close"
+  },
+  "footer": {
+    "global": "GLOBAL:",
+    "company_name": "SAFELEMENT LIMITED",
+    "address1": "OFFICE 1111, SUITE 1102, LEE GARDEN ONE, 33 HYSAN AVENUE,",
+    "address2": "CAUSEWAY BAY, HONG KONG",
+    "eu": "EUROPEAN UNION:",
+    "eu_company": "SAFE3 UAB",
+    "reg_code": "REGISTRATION CODE: 306141950",
+    "eu_address": "ADDRESS: VILNIUS, J. JASINSKIO G. 16B, LT-03163",
+    "iso9001": "ISO 9001",
+    "iso27001": "ISO 27001",
+    "for_business": "FOR BUSINESS",
+    "transaction_monitoring": "Transaction Monitoring",
+    "kyt": "KYT",
+    "kyc_kyb": "KYC/KYB",
+    "amlbot_tracer": "AMLBot",
+    "tracer": "Tracer",
+    "aml_training": "AML Training",
+    "consulting": "Consulting",
+    "for_personal": "FOR PERSONAL USE",
+    "aml_chat": "AML Chat Bot",
+    "investigation": "Investigation",
+    "company": "COMPANY",
+    "about": "About Us",
+    "analysis": "Analysis",
+    "certifications": "Certifications",
+    "blog": "Blog",
+    "press_kit": "Press kit",
+    "careers": "Careers",
+    "social_networks": "SOCIAL NETWORKS",
+    "telegram": "Telegram",
+    "linkedin": "LinkedIn",
+    "x": "X",
+    "youtube": "YouTube",
+    "medium": "Medium"
+  }
+}
